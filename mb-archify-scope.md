@@ -1,7 +1,7 @@
 ---
 title: "mb-archify-scope"
 doc-id: "mb-ab9e047b"
-updated: "2026-11-12"
+updated: "2026-12-14"
 ---
 # mb-archify-scope — Front-of-pipe scoping for /archify
 
@@ -12,10 +12,10 @@ developer approves and the Archify run consumes. It is invoked *before*
 
 This file is the canonical specification — the reviewed source of truth.
 The installed runnable copy lives at
-`~/.config/opencode/skills/mb-archify-scope/SKILL.md` and is kept identical
-to this document per the ecosystem's install pattern (the master explainer's
-component-suite convention: repo holds the spec, WSL holds the runnable copy).
-Change this file and the installed copy together.
+`~/.config/opencode/skills/mb-archify-scope/SKILL.md`; Claude Code reads the
+same copy through the link `~/.claude/skills/mb-archify-scope`. `commit-all.sh`
+copies this document's body into the installed copy at every commit, so only
+this file is edited.
 
 ---
 
